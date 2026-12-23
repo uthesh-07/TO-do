@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My To-Do</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body img src="background.jpg" alt="Background Image">
+
+
+<div class="app">
+  <h1>My To-Do List</h1>
+
+  <form id="taskForm">
+    <input type="text" id="taskInput" placeholder="Type a task...">
+    <button type="submit">Add</button>
+  </form>
+
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="active">Active</button>
+    <button data-filter="done">Done</button>
+  </div>
+
+  <ul id="taskList"></ul>
+
+  <div class="footer">
+    <p id="counter">0 tasks left</p>
+    <button id="clearBtn">Clear completed</button>
+  </div>
+</div>
+
+</body>
+</html>
